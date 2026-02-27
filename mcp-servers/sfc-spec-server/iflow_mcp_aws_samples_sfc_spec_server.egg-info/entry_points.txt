@@ -1,0 +1,2 @@
+[console_scripts]
+sfc_spec = sfc_spec.server:main
